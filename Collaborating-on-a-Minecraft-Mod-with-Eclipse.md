@@ -1,1 +1,0 @@
-## Collaborating on a Minecraft Mod with Eclipse
